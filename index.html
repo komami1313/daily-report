@@ -194,7 +194,7 @@
         <div class="form-group"><label>内既存人数</label><input type="number" id="existingCount" value="0"></div>
     </div>
 
-    <div class="sub-section-title">∟U12発掘（子ども）</div>
+    <div class="sub-section-title">∟U22発掘（子ども）</div>
     <div class="grid-2">
         <div class="form-group"><label>月間発掘件数（前日迄累計）</label><input type="number" id="u12Prev" value="0" readonly style="background: #e9ecef;"></div>
         <div class="form-group"><label>本日発掘件数</label><input type="number" id="u12Today" value="0"></div>
@@ -327,7 +327,7 @@
         }
 
         // 前日迄累計（月間実績）の読み込み
-        document.getElementById('u12Prev').value = extractNum('\n∟U12発掘（子ども）\n', '・月間発掘件数：') || 0;
+        document.getElementById('u12Prev').value = extractNum('\n∟U22発掘（子ども）\n', '・月間発掘件数：') ?? extractNum('\n∟U12発掘（子ども）\n', '・月間発掘件数：') ?? 0;
         document.getElementById('simPrev').value = extractNum('\n▼SIM\n', '月間実績：') || 0;
         document.getElementById('iPadApproachPrev').value = extractNum('\n▼iPad\n', 'アプローチ累計数：') || 0;
         document.getElementById('hikariTurboPrev').value = extractNum('\nひかり＋Turbo\n', '月間実績：') || 0;
@@ -403,7 +403,7 @@
 '▼集客\n' +
 '本日来客数：' + visitorCount + '人（' + visitorPairs + '組）\n' +
 '∟内既存：' + existingCount + '人\n' +
-'∟U12発掘（子ども）\n' +
+'∟U22発掘（子ども）\n' +
 '・月間発掘件数： ' + (u12Prev + u12Today) + '件\n' +
 '・本日発掘件数： ' + u12Today + '件\n\n' +
 '▼SIM\n' +
